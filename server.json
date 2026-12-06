@@ -5,7 +5,7 @@
   "description": "Подключите продукт к партнёрской сети WorkDaddy: проект, оплаты, пиксель, тестовая оплата",
   "websiteUrl": "https://workdaddy.ru",
   "repository": {
-    "url": "https://github.com/Tokely-me/workdaddy-mcp",
+    "url": "https://github.com/4EZ4KMI/workdaddy-mcp",
     "source": "github"
   },
   "version": "0.2.0",
