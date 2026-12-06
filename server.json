@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "ru.workdaddy/mcp",
+  "title": "WorkDaddy",
+  "description": "Подключите продукт к партнёрской сети WorkDaddy: проект, оплаты, пиксель, тестовая оплата",
+  "websiteUrl": "https://workdaddy.ru",
+  "repository": {
+    "url": "https://github.com/Tokely-me/workdaddy-mcp",
+    "source": "github"
+  },
+  "version": "0.2.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.workdaddy.ru"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <title>Пример: пиксель WorkDaddy</title>
+    <!-- 1. На всех страницах сайта. data-project — id проекта из кабинета (вкладка «Подключение»). -->
+    <script async src="https://api.workdaddy.ru/v1/pixel.js" data-project="ID_ПРОЕКТА"></script>
+  </head>
+  <body>
+    <!--
+      Пиксель сам сохраняет метку партнёра из ?pk_click= в cookie _wd_click (90 дней, ваш домен).
+      Прочитайте её на сервере при создании платежа и передайте в метаданные платёжки и в API.
+    -->
+
+    <!-- 2. Только на странице «Спасибо за оплату»: тот же номер платежа, что в API и в уведомлении платёжки. -->
+    <script>
+      window.wd = window.wd || function () { (wd.q = wd.q || []).push(arguments) };
+      wd("purchase", { order_id: "НОМЕР_ПЛАТЕЖА", amount: 99000 }); // сумма в копейках
+    </script>
+  </body>
+</html>
